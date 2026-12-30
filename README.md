@@ -5,14 +5,14 @@
 2026 MCA graduate based in Tiruppur, India. I turn raw data into clear dashboards and decisions — validated data, documented definitions, and insights a business can act on. Immediate joiner, open to relocate (Coimbatore · Chennai · Hyderabad · Bengaluru · Kochi · Remote India).
 
 ## Skills
-- **BI & Reporting:** Power BI, DAX, Power Query, Excel (advanced), PowerPoint
-- **Data:** SQL (MySQL), Python (Pandas, NumPy, Matplotlib), ETL concepts
-- **Also learning:** Alteryx, Databricks, R (basics)
+- **BI & Reporting:** Power BI, DAX, Power Query, Excel (advanced), Tableau, PowerPoint
+- **Data:** SQL (MySQL), Python (Pandas, NumPy, Matplotlib, Seaborn), PySpark, ETL concepts
+- **Also learning:** Alteryx, Databricks
 
 ## Featured Projects
 | Project | What it answers | Tools |
 |---|---|---|
-| [Supply Chain Analytics](https://github.com/gokul7282/supply-chain-analytics) | Where are delivery delays and freight costs leaking across 10,324 shipments, 43 countries and 73 vendors? | MySQL · Power BI |
+| [Supply Chain Analytics](https://github.com/gokul7282/supply-chain-analytics) | Where are delivery delays and freight costs leaking across 10,324 shipments, 43 countries and 73 vendors? | Python · Power BI |
 | [Customer Churn Analysis](https://github.com/gokul7282/Customer-Churn-Analysis) | Which contract, tenure and payment patterns drive churn among 7,043 telecom customers? | Python · Power BI |
 | [Executive Sales & KPI Dashboard](https://github.com/gokul7282/Executive-Sales-Revenue-KPI-Analytics-Dashboard) | How are revenue and profit performing across 25K orders and 4,873 customers, by region and product? | MySQL · Python · Power BI |
 
